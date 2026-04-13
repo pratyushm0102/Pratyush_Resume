@@ -1,0 +1,191 @@
+%-------------------------
+% Resume in Latex
+% Author : Pratyush Mishra
+%------------------------
+
+\documentclass[letterpaper,10pt]{article} % Optimized for single page
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{fontawesome5} % Required for icons
+\input{glyphtounicode}
+
+%----------FONT OPTIONS----------
+\pagestyle{fancy}
+\fancyhf{} 
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% ATS-friendly margins: 0.5in left/right, balanced top/bottom
+\setlength{\footskip}{12pt}
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-0.25in}
+\addtolength{\textheight}{1.2in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting - Tighter spacing
+\titleformat{\section}{
+  \vspace{-8pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-1pt}} % Reduced vertical space after items
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-1pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-5pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-5pt}
+}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}[itemsep=-1pt, parsep=0pt, topsep=0pt]} % Tighter lists
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-6pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\begin{document}
+
+% --- FIXED HEADER ---
+\begin{center}
+    % FIX: Removed \scshape to fix "Font shape undefined" error
+    \textbf{\Huge Pratyush Mishra} \\ \vspace{0pt}
+    \small 7999296966 $|$ \href{mailto:pratyush.m0102@gmail.com}{\underline{pratyush.m0102@gmail.com}} $|$
+    \href{https://linkedin.com/in/pratyush-mishra-a18570373}{\underline{linkedin.com/in/pratyush}} $|$
+    \href{https://github.com/pratyushm0102}{\underline{github.com/pratyush}} $|$ India
+\end{center}
+
+%-----------SUMMARY-----------
+\section{Professional Summary}
+\begin{itemize}[leftmargin=0.15in, label={}]
+  \small{\item{Software engineer with hands-on experience in Next.js, React, Node.js, Express.js, TypeScript, Prisma, PostgreSQL, MongoDB, Redis, and AWS EC2. Improved API response time by 30\%, reduced merge conflicts by 40\%, delivered 4 production applications, and supported deployments across 2 production environments.}}
+\end{itemize}
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Jawaharlal Nehru College of Technology}{Ratahara, Rewa, Madhya Pradesh}
+      {Bachelor of Technology in Computer Science \& Engineering - CGPA: 7.63}{Aug. 2022 -- May 2026}
+    \resumeSubheading
+      {Saraswati Higher Secondary}{Sirmour, Rewa, Madhya Pradesh}
+      {Higher Secondary School - Percentage: 76.2}{Apr. 2021 -- May 2022}
+    \resumeSubheading
+      {Saraswati Higher Secondary}{Sirmour, Rewa, Madhya Pradesh}
+      {Secondary School - Percentage: 74.25}{Apr. 2019 -- May 2020}
+  \resumeSubHeadingListEnd
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {Software Developer Intern \href{https://drive.google.com/file/d/1xA-p7Ve0MMNLlUMp78osw6ltu6We-JPc/view}{\footnotesize \color{blue}\underline{[ View Completion Letter ]} \faExternalLink*}}{Jul. 2025 -- Oct. 2025}
+      {Ninjafarm Services Private Limited}{Amalner, Dist. Jalgaon}
+      \resumeItemListStart
+        \resumeItem{\textbf{React.js UI Development:} Built responsive marketplace interfaces, improving usability across desktop and mobile experiences.}
+        \resumeItem{\textbf{API Integration:} Connected frontend modules with backend APIs across 2 application layers for stable real-time data flow.}
+        \resumeItem{\textbf{Backend Optimization:} Tuned Node.js/Express APIs and MongoDB queries, reducing retrieval time by 30\%.}
+      \resumeItemListEnd
+      
+    \resumeSubheading
+      {Backend Development Team Lead}{Jan. 2025 -- May 2025}
+        {Jawaharlal Nehru College of Technology}{Ratahara, Rewa, Madhya Pradesh}
+      \resumeItemListStart
+        \resumeItem{\textbf{Team Leadership:} Led 4 developers in designing scalable backend services with Node.js and Express.js.}
+        \resumeItem{\textbf{Database Design:} Optimized MongoDB schemas and API contracts to improve response consistency and integration speed.}
+        \resumeItem{\textbf{API Security:} Implemented JWT-based REST APIs and code review workflows, reducing merge conflicts by 40\%.}
+    \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+%-----------PROJECTS-----------
+\section{Projects}
+\resumeSubHeadingListStart
+ \resumeProjectHeading
+   {\textbf{ToLink} $|$ \href{https://tolink.tech}{\color{blue}\underline{tolink.tech} \faExternalLink*} $|$ \emph{Next.js, TypeScript, Prisma, PostgreSQL, Clerk}}
+      {Jan. 2026 -- Present}
+      \resumeItemListStart
+        \resumeItem{\textbf{Platform Architecture:} Shipped a production-ready platform with 5 core features, including profiles, links, short URLs, analytics, and authentication.}
+        \resumeItem{\textbf{Authentication \& Data Layer:} Configured Clerk auth, username-based routing, and Prisma ORM with 4 relational models.}
+        \resumeItem{\textbf{Deployment:} Provisioned AWS EC2 with Nginx, PM2, SSL, and Ubuntu hardening, achieving 99\% uptime.}
+      \resumeItemListEnd
+
+ \resumeProjectHeading
+   {\textbf{NeetCode} $|$ \href{https://neetcode.me}{\color{blue}\underline{neetcode.me} \faExternalLink*} $|$ \emph{React, Node.js, Express.js, MongoDB, Redis}}
+      {Sep. 2025 -- Present}
+      \resumeItemListStart
+        \resumeItem{\textbf{Product Engineering:} Built a coding interview platform with 3 user roles, problem browsing, submissions, and admin management.}
+        \resumeItem{\textbf{Performance \& Reliability:} Implemented JWT APIs, Redis caching, and rate limiting across 100\% API endpoints.}
+        \resumeItem{\textbf{Production Hosting:} Launched on AWS EC2 with HTTPS, custom DNS routing, and hardened configuration.}
+      \resumeItemListEnd
+
+ \resumeProjectHeading
+   {\textbf{Food Ordering Platform} $|$ \href{https://order-delivery-amtw.vercel.app/}{\color{blue}\underline{Live App} \faExternalLink*} $|$ \href{https://order-delivery-wzur.vercel.app/}{\color{blue}\underline{Admin Panel} \faExternalLink*} $|$ \emph{React, Node.js, MongoDB}}
+      {Jan. 2025 -- Present}
+      \resumeItemListStart
+        \resumeItem{\textbf{Full-Stack Delivery:} Built a food ordering system with 2 portals for menu, order, and account management.}
+        \resumeItem{\textbf{Payments \& Security:} Added JWT authentication, role-based access control, and Stripe integration with server-side verification.}
+        \resumeItem{\textbf{Deployment:} Ran frontend and backend across Vercel and Render in 2 production environments.}
+      \resumeItemListEnd
+
+ \resumeProjectHeading
+   {\textbf{Travel Booking Platform - Buddy In Hills} $|$ \href{https://buddyinhills.com/}{\color{blue}\underline{buddyinhills.com} \faExternalLink*} $|$ \emph{React.js, Firebase, Vercel}}
+      {Jul. 2025 -- Present}
+      \resumeItemListStart
+        \resumeItem{\textbf{Frontend Development:} Built a responsive SPA with booking workflows, reusable UI components, and client-side validation.}
+        \resumeItem{\textbf{Real-Time Features:} Used Firebase authentication and data synchronization for booking updates and profile operations.}
+        \resumeItem{\textbf{Performance Optimization:} Reduced initial load time by 40\% using lazy loading and component-level code splitting.}
+      \resumeItemListEnd
+\resumeSubHeadingListEnd
+
+%-----------PROGRAMMING SKILLS-----------
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+    \textbf{Languages}{: JavaScript, TypeScript, Python, C/C++, HTML/CSS} \\
+    \textbf{Frameworks \& Libraries}{: Next.js, React.js, Node.js, Express.js, Tailwind CSS, Prisma, Clerk, Redux, Mongoose, Stripe} \\
+    \textbf{Databases \& Caching}{: PostgreSQL, MongoDB, Redis, Firebase} \\
+    \textbf{Cloud \& DevOps}{: AWS EC2, Nginx, PM2, SSL/TLS, DNS, Ubuntu, Vercel, Render} \\
+    \textbf{Data Analysis \& Tools}{: MS Excel (Pivot Tables, VLOOKUP), Google Sheets, Basic Statistics} \\ 
+    \textbf{Developer Tools}{: Git, GitHub, VS Code, Postman, MongoDB Compass, Prisma Studio, Vite, Google AI Studio}
+    }}
+ \end{itemize}
+%-------------------------------------------
+\end{document}
